@@ -1,0 +1,218 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Lokah Chapter One: Chandra",
+      "genre": [
+        "Drama"
+      ],
+      "rating": 7.6,
+      "year": 2025,
+      "poster": "https://cinemaspice.in/wp-content/uploads/2025/11/Lokah-Chapter-1-Chandra-OTT-Release.jpg"
+    },
+    {
+      "id": "2",
+      "title": "Thudarum",
+      "genre": [
+        "Drama",
+        "Thriller"
+      ],
+      "rating": 7.8,
+      "year": 2025,
+      "poster": "https://assets.voxcinemas.com/posters/P_HO00012111_1744359493420.jpg"
+    },
+    {
+      "id": "3",
+      "title": "Officer on Duty",
+      "genre": [
+        "Action",
+        "Drama"
+      ],
+      "rating": "7.5",
+      "year": "2025",
+      "poster": "https://image.tmdb.org/t/p/original/zi9EgOWVYDVjvKAGRc8D9y1y11l.jpg"
+    },
+    {
+      "id": "4",
+      "title": "Rekhachithram",
+      "genre": [
+        "Drama"
+      ],
+      "rating": 7.2,
+      "year": 2025,
+      "poster": "https://image.tmdb.org/t/p/original/t6ks6F10TOyQ607P6aNdOCY7HZc.jpg"
+    },
+    {
+      "id": "5",
+      "title": "Manjummel Boys",
+      "genre": [
+        "Drama",
+        "Comedy"
+      ],
+      "rating": 9,
+      "year": 2024,
+      "poster": "https://image.tmdb.org/t/p/original/bswrtewwthpsh6nABiqKevU4UBI.jpg"
+    },
+    {
+      "id": "6",
+      "title": "The Goat Life",
+      "genre": [
+        "Drama"
+      ],
+      "rating": 8.4,
+      "year": 2024,
+      "poster": "https://juksun.com/wp-content/uploads/2021/12/The-Goat-Life-Movie-Poster-2.jpg"
+    },
+    {
+      "id": "7",
+      "title": "Kishkindha Kaandam",
+      "genre": [
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 7.9,
+      "year": 2024,
+      "poster": "https://image.tmdb.org/t/p/original/n5dNVLybwT5CE7X1VQ1KkSrALMU.jpg"
+    },
+    {
+      "id": "8",
+      "title": "Bougainvillea",
+      "genre": [
+        "Drama"
+      ],
+      "rating": 7.1,
+      "year": 2024,
+      "poster": "https://tse2.mm.bing.net/th/id/OIP.guW7xZrUpGJ5cCkW_kkGHQHaLH?pid=ImgDet&w=474&h=711&rs=1&o=7&rm=3"
+    },
+    {
+      "id": "9",
+      "title": "Rifle Club",
+      "genre": [
+        "Drama",
+        "Sport"
+      ],
+      "rating": 7.7,
+      "year": 2024,
+      "poster": "https://image.tmdb.org/t/p/original/6UZi3LOZZjdtPBQlCB4l1dII17x.jpg"
+    },
+    {
+      "id": "10",
+      "title": "Aavesham",
+      "genre": [
+        "Action",
+        "Comedy"
+      ],
+      "rating": 8.2,
+      "year": 2024,
+      "poster": "https://live.staticflickr.com/65535/53573351556_c5eeea7542_b.jpg"
+    },
+    {
+      "id": "11",
+      "title": "Turbo",
+      "genre": [
+        "Action",
+        "Comedy"
+      ],
+      "rating": 7.5,
+      "year": 2024,
+      "poster": "https://upload.wikimedia.org/wikipedia/en/e/e2/Turbo_Poster.jpg"
+    },
+    {
+      "id": "12",
+      "title": "Varshangalkku Shesham",
+      "genre": [
+        "Drama",
+        "Musical"
+      ],
+      "rating": 8,
+      "year": 2024,
+      "poster": "https://image.tmdb.org/t/p/original/dVLqE9aEszo8yrc8TDk3bloYHHS.jpg"
+    },
+    {
+      "id": "13",
+      "title": "Sookshmadarshini",
+      "genre": [
+        "Drama"
+      ],
+      "rating": 7.3,
+      "year": 2024,
+      "poster": "https://images.static-bluray.com/products/20/164414_1_large.jpg"
+    },
+    {
+      "id": "14",
+      "title": "Identity",
+      "genre": [
+        "Thriller",
+        "Mystery"
+      ],
+      "rating": 8.3,
+      "year": 2025,
+      "poster": "https://imgix.hoyts.com.au/mx/posters/nz/identity-59af9e29.jpg"
+    },
+    {
+      "id": "15",
+      "title": "Prince and Family",
+      "genre": [
+        "Drama",
+        "Comedy"
+      ],
+      "rating": 7.4,
+      "year": 2025,
+      "poster": "https://image.tmdb.org/t/p/original/bsFg2yv4zeOSbch0K3xxObrvux1.jpg"
+    },
+    {
+      "id": "18",
+      "title": "Guruvayoor Ambalanadayil",
+      "genre": [
+        "Drama",
+        "Comedy"
+      ],
+      "rating": 7.8,
+      "year": 2024,
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/3c71cdcbbff3677b2576f49dfb8e3950f2a4f7da6ca6e11124bfdd97665cda7a.jpg"
+    },
+    {
+      "id": "19",
+      "title": "Alappuzha Gymkhana",
+      "genre": [
+        "Drama",
+        "Comedy"
+      ],
+      "rating": 7.6,
+      "year": 2025,
+      "poster": "https://image.tmdb.org/t/p/original/yljAiBDLlLpuQ6lzt4tYTj5qExt.jpg"
+    },
+    {
+      "id": "20",
+      "title": "L2: Empuraan",
+      "genre": [
+        "Action",
+        "Drama"
+      ],
+      "rating": 9.1,
+      "year": 2025,
+      "poster": "https://tse4.mm.bing.net/th/id/OIP.gqS1khrZDEo_HJHlQ0wn7QHaLD?rs=1&pid=ImgDetMain&o=7&rm=3"
+    },
+    {
+      "id": "14",
+      "title": "Thalavara",
+      "genre": [
+        "Drama"
+      ],
+      "rating": 8.3,
+      "year": 2025,
+      "poster": "https://bingeddata.s3.amazonaws.com/uploads/2025/10/thalavara-768x1152.jpg"
+    },
+    {
+      "id": "101",
+      "title": "Diés Iraé",
+      "genre": [
+        "Horror",
+        "Thriller"
+      ],
+      "rating": "7.9",
+      "year": 2025,
+      "poster": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/dies-irae-et00457060-1760593926.jpg"
+    }
+  ]
+}
